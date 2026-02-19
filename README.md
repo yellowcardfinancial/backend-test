@@ -1,4 +1,4 @@
-# Yellow Card — Senior Backend Engineer (SAM + LocalStack Live Coding Kit)
+# Yellow Card - Senior Backend Engineer (SAM + LocalStack Test Kit)
 
 This kit runs **AWS Serverless Application Model (SAM)** on **LocalStack** (CloudFormation in Docker).
 It provisions:
